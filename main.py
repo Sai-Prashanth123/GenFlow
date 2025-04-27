@@ -26,17 +26,17 @@ app.add_middleware(
 )
 
 # Azure OpenAI credentials
-endpoint = "https://agentplus.openai.azure.com/"
-model_name = "gpt-4o"
-deployment = "gpt-4o"
-subscription_key = "1TPW16ifwPJccSiQPSHq63nU7IcT6R9DrduIHBYwCm5jbUWiSbkLJQQJ99BDACYeBjFXJ3w3AAABACOG3Yia"
-api_version = "2024-02-15-preview"
+endpoint = os.getenv("AZURE_ENDPOINT", "https://agentplus.openai.azure.com/")
+model_name = os.getenv("AZURE_MODEL", "gpt-4o")
+deployment = os.getenv("AZURE_DEPLOYMENT", "gpt-4o")
+subscription_key = os.getenv("AZURE_API_KEY", "")
+api_version = os.getenv("AZURE_API_VERSION", "2024-02-15-preview")
 
 # Azure TTS credentials
-tts_endpoint = "https://ai-ganeshpalli7794859ai875914124437.cognitiveservices.azure.com/openai/deployments/gpt-4o-mini-tts/audio/speech"
-tts_api_key = "CnEhEPIrlvJx9niOq9n5WAnqCk8VS4pLowu9SruFa29cphI8FK5FJQQJ99BCACHYHv6XJ3w3AAAAACOGe6F7"
-tts_api_version = "2025-03-01-preview"
-tts_model = "gpt-4o-mini-tts"
+tts_endpoint = os.getenv("AZURE_TTS_ENDPOINT", "")
+tts_api_key = os.getenv("AZURE_TTS_API_KEY", "")
+tts_api_version = os.getenv("AZURE_TTS_API_VERSION", "2025-03-01-preview")
+tts_model = os.getenv("AZURE_TTS_MODEL", "gpt-4o-mini-tts")
 
 client = AzureOpenAI(
     api_version=api_version,

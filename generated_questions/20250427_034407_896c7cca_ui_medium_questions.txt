@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: ui.pdf
+Date: 2025-04-27 03:44:16
+
+Question 1: What is the primary purpose of design documentation for UX designers?
+A. To create static mockups
+B. To log design choices and processes
+C. To prioritize marketing strategies
+D. To redline individual screens
+Correct Answer: B
+Explanation: Design documentation is primarily about logging the design choices, processes, and rationale to bring order to development chaos and improve collaboration.
+
+Question 2: Which of the following is NOT typically included in design documentation?
+A. Design principles
+B. User data and evidence
+C. Team hierarchy charts
+D. Interaction and behavior
+Correct Answer: C
+Explanation: Team hierarchy charts are not part of design documentation, which focuses on design-related aspects like interaction, logic, and user flow.
+
+Question 3: Why is it beneficial to document design principles?
+A. To help developers debug code
+B. To create clickable prototypes
+C. To assist other teams like marketing and product strategy
+D. To ensure no one deletes Figma notes
+Correct Answer: C
+Explanation: Documenting design principles allows other teams, such as marketing and product strategy, to align with the design direction and utilize the principles for their tasks.
+
+Question 4: Which tool is mentioned as a platform for design documentation?
+A. Photoshop
+B. Notion
+C. Slack
+D. JIRA
+Correct Answer: B
+Explanation: Notion is specifically mentioned in the text as one of the platforms suitable for design documentation alongside Confluence and Figma.
+
+Question 5: What is a key advantage of documenting your design thought process?
+A. It eliminates the need for QA
+B. It helps find missing pieces or plot holes
+C. It reduces development time by 50%
+D. It replaces the need for collaboration with others
+Correct Answer: B
+Explanation: Documenting the design thought process helps identify missing details or inconsistencies, effectively acting as a form of quality assurance for your work.
+
+Question 6: What feature of Figma is recommended to avoid confusion during development stages?
+A. Clickable prototypes
+B. Floating post-its
+C. Labeling sections as 'Ready for development'
+D. Creating fake buttons
+Correct Answer: C
+Explanation: Labeling sections as 'Ready for development' ensures that developers can easily identify relevant portions of the design, avoiding mix-ups during the development process.
+
+Question 7: Why is it important to outline the product strategy context in design documentation?
+A. To reduce the number of stakeholders
+B. To clarify the audience and goals of the feature
+C. To replace the design brief entirely
+D. To produce more marketing taglines
+Correct Answer: B
+Explanation: Outlining the product strategy context helps clarify why the feature is being built, the target audience, and how it aligns with higher-level goals, ensuring the design process stays focused.
+

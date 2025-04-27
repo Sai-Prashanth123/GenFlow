@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: Machine_learning_is_a_branch_of_Artificial_Intelligence_.pdf
+Date: 2025-04-27 03:23:19
+
+Question 1: What is the primary goal of Machine Learning (ML)?
+A. A. To write explicit code for every task
+B. B. To enable computers to learn from data without explicit programming
+C. C. To replace human intelligence entirely
+D. D. To create hardware for data processing
+Correct Answer: B
+Explanation: Machine Learning focuses on developing models that allow computers to learn from data without being explicitly programmed for each task.
+
+Question 2: Which type of learning uses labeled data to train models for predicting or classifying unseen data?
+A. A. Unsupervised Learning
+B. B. Semi-Supervised Learning
+C. C. Supervised Learning
+D. D. Reinforcement Learning
+Correct Answer: C
+Explanation: Supervised Learning trains models on labeled data to make predictions or classifications on new data.
+
+Question 3: Which algorithm is specifically used for predicting continuous numerical values?
+A. A. Logistic Regression
+B. B. Decision Trees
+C. C. Linear Regression
+D. D. k-Nearest Neighbors (k-NN)
+Correct Answer: C
+Explanation: Linear Regression is designed to predict continuous numerical values by modeling the relationship between input and output.
+
+Question 4: What is the main difference between Bagging and Boosting in ensemble learning?
+A. A. Bagging combines models sequentially, Boosting trains them independently
+B. B. Bagging corrects errors of previous models, Boosting trains models independently
+C. C. Bagging combines models trained independently, Boosting builds models sequentially
+D. D. Bagging uses unstructured data, Boosting relies on structured data
+Correct Answer: C
+Explanation: Bagging combines models trained independently, while Boosting builds models sequentially, correcting errors in the previous ones.
+
+Question 5: Which clustering method is density-based and used to find clusters in spatial data with noise?
+A. A. K-Means Clustering
+B. B. Hierarchical Clustering
+C. C. DBSCAN
+D. D. Gaussian Mixture Models
+Correct Answer: C
+Explanation: DBSCAN is a density-based clustering method designed to identify clusters and handle noise in spatial data.
+
+Question 6: Which dimensionality reduction technique is used to simplify datasets while retaining key information?
+A. A. Apriori Algorithm
+B. B. Principal Component Analysis (PCA)
+C. C. Affinity Propagation
+D. D. Q-Learning
+Correct Answer: B
+Explanation: Principal Component Analysis (PCA) reduces the number of features in a dataset while retaining the most critical information.
+
+Question 7: Which reinforcement learning method directly interacts with the environment and adjusts actions based on feedback?
+A. A. Model-Based Methods
+B. B. Model-Free Methods
+C. C. Clustering
+D. D. Semi-Supervised Learning
+Correct Answer: B
+Explanation: Model-Free Methods in reinforcement learning learn directly from experience by interacting with the environment and adjusting actions based on feedback.
+

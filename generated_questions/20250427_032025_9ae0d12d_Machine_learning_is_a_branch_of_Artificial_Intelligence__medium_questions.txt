@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: Machine_learning_is_a_branch_of_Artificial_Intelligence_.pdf
+Date: 2025-04-27 03:20:38
+
+Question 1: What is the primary goal of Machine Learning?
+A. A. To explicitly program computers for every task
+B. B. To enable computers to learn from data without being explicitly programmed for every task
+C. C. To create hardware for better computational efficiency
+D. D. To replace human intelligence entirely
+Correct Answer: B
+Explanation: Machine Learning focuses on developing algorithms that help computers learn from data rather than requiring explicit programming for each task.
+
+Question 2: Which type of machine learning involves labeled data to predict or classify unseen data?
+A. A. Unsupervised Learning
+B. B. Reinforcement Learning
+C. C. Supervised Learning
+D. D. Semi-Supervised Learning
+Correct Answer: C
+Explanation: Supervised Learning uses labeled data to train models, enabling them to make predictions or classifications on new data.
+
+Question 3: Which supervised learning algorithm is typically used for predicting continuous numerical values?
+A. A. Logistic Regression
+B. B. Linear Regression
+C. C. Decision Trees
+D. D. Naïve Bayes
+Correct Answer: B
+Explanation: Linear Regression is a method used to predict continuous numerical values based on the relationship between input and output variables.
+
+Question 4: In Unsupervised Learning, which method is used to group data points based on their similarities?
+A. A. Regression
+B. B. Clustering
+C. C. Reinforcement Learning
+D. D. Semi-Supervised Learning
+Correct Answer: B
+Explanation: Clustering is a technique in Unsupervised Learning that groups data points into clusters based on their similarities or differences.
+
+Question 5: Which algorithm is part of the dimensionality reduction technique in Unsupervised Learning?
+A. A. K-Means Clustering
+B. B. Principal Component Analysis (PCA)
+C. C. Apriori Algorithm
+D. D. Q-Learning
+Correct Answer: B
+Explanation: Principal Component Analysis (PCA) is a method used in dimensionality reduction to simplify datasets while retaining the most important information.
+
+Question 6: What is the main purpose of Reinforcement Learning?
+A. A. To label data for better predictions
+B. B. To interact with the environment and learn based on rewards
+C. C. To reduce the size of datasets
+D. D. To predict spam emails
+Correct Answer: B
+Explanation: Reinforcement Learning focuses on interacting with the environment and learning through trial and error to maximize rewards.
+
+Question 7: Which machine learning algorithm is best suited for market basket analysis to find patterns between items?
+A. A. K-Means Clustering
+B. B. Apriori Algorithm
+C. C. Support Vector Machines (SVM)
+D. D. Random Forest
+Correct Answer: B
+Explanation: The Apriori Algorithm is commonly used in Association Rule Mining to identify patterns between items in large datasets, such as in market basket analysis.
+

@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: Machine_learning_is_a_branch_of_Artificial_Intelligence_.pdf
+Date: 2025-04-27 03:35:55
+
+Question 1: What is the primary goal of supervised learning in machine learning?
+A. To group data points into clusters
+B. To predict or classify new, unseen data using labeled data
+C. To reduce the number of features in a dataset
+D. To learn through trial and error to maximize rewards
+Correct Answer: B
+Explanation: Supervised learning trains models on labeled data to predict or classify new, unseen data.
+
+Question 2: Which of the following algorithms is best suited for predicting continuous numerical values?
+A. Logistic Regression
+B. k-Nearest Neighbors
+C. Linear Regression
+D. Decision Trees
+Correct Answer: C
+Explanation: Linear Regression is specifically designed to predict continuous numerical values by finding a relationship between input and output.
+
+Question 3: What type of learning involves finding patterns or groups in unlabeled data?
+A. Supervised Learning
+B. Unsupervised Learning
+C. Semi-Supervised Learning
+D. Reinforcement Learning
+Correct Answer: B
+Explanation: Unsupervised Learning focuses on finding patterns or groups in unlabeled data, such as clustering or dimensionality reduction.
+
+Question 4: Which of the following describes reinforcement learning?
+A. It combines labeled and unlabeled data.
+B. It learns through trial and error to maximize rewards.
+C. It uses labeled data to predict unseen data.
+D. It reduces the number of features in a dataset.
+Correct Answer: B
+Explanation: Reinforcement Learning involves learning through trial and error by interacting with the environment to maximize rewards.
+
+Question 5: Which model is useful for classifying 'yes' or 'no' type outputs?
+A. Linear Regression
+B. Logistic Regression
+C. Support Vector Machines
+D. Random Forest
+Correct Answer: B
+Explanation: Logistic Regression is commonly used for binary classification problems where the output is a 'yes' or 'no' type answer.
+
+Question 6: What is the main purpose of dimensionality reduction in machine learning?
+A. To increase the number of features in a dataset
+B. To simplify datasets while retaining the most important information
+C. To classify data into specific categories
+D. To cluster data points based on similarities
+Correct Answer: B
+Explanation: Dimensionality reduction simplifies datasets by reducing the number of features while retaining the most important information.
+
+Question 7: Which of the following methods is an example of a bagging ensemble technique?
+A. Boosting
+B. Random Forest
+C. Support Vector Machines
+D. k-Means Clustering
+Correct Answer: B
+Explanation: Random Forest is a bagging ensemble technique that combines multiple decision trees for improved accuracy and stability.
+

@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: ui.pdf
+Date: 2025-04-27 03:37:12
+
+Question 1: What is the primary purpose of design documentation for UX designers?
+A. To create additional redlines and specs
+B. To record and explain design decisions and processes
+C. To prioritize visual design over functionality
+D. To market the product to potential users
+Correct Answer: B
+Explanation: Design documentation is meant to record and explain the unique processes involved in creating, working on, and iterating a feature, as well as the rationale behind design choices.
+
+Question 2: Which of the following is NOT typically included in design documentation?
+A. User flow and overview documents
+B. Logic and technical considerations
+C. Marketing strategies and campaigns
+D. Design principles and rationale
+Correct Answer: C
+Explanation: Marketing strategies and campaigns are not part of design documentation; the focus is on the design process, logic, rationale, and technical aspects.
+
+Question 3: Why is design documentation important for collaboration in an organization?
+A. It creates individual silos for each team
+B. It ensures all teams use the same design tools
+C. It aligns design decisions with product strategy and benefits other teams
+D. It eliminates the need for meetings and discussions
+Correct Answer: C
+Explanation: Design documentation aligns design decisions with product strategy and helps other teams, like product and marketing, understand and use the design principles effectively.
+
+Question 4: Which of the following platforms can be used for design documentation?
+A. Confluence, Notion, and Figma
+B. Photoshop, Illustrator, and Sketch
+C. Google Ads, Facebook Ads, and LinkedIn
+D. Excel, Word, and PowerPoint
+Correct Answer: A
+Explanation: Confluence, Notion, and Figma are commonly used platforms for design documentation, providing tools for organizing and sharing textual and visual design notes.
+
+Question 5: What is a key feature of Figma that helps organize design documentation?
+A. Using floating post-its
+B. Separating the canvas into sections
+C. Locking all design elements
+D. Exporting designs into PDFs
+Correct Answer: B
+Explanation: Figma allows users to separate the canvas into sections based on related ideas or development stages, making it easier for collaborators to navigate.
+
+Question 6: How does documenting your design thought process help with quality assurance (QA)?
+A. It replaces the need for external QA testing
+B. It identifies missing pieces and plot holes in your work
+C. It ensures your designs are visually appealing
+D. It prevents developers from changing your designs
+Correct Answer: B
+Explanation: Documenting your thought process allows you to reflect on your choices, identify gaps, and ensure you’ve covered all crucial details in your project.
+
+Question 7: What should be included in the product strategy context of design documentation?
+A. The visual hierarchy of screens
+B. The target audience, goals, and feature integration
+C. Clickable prototypes of the design
+D. Marketing taglines for the product
+Correct Answer: B
+Explanation: The product strategy context outlines the target audience, goals, and where the feature fits into the overall product strategy, helping align design methods with strategic objectives.
+

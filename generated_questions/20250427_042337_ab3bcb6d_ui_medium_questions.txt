@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: ui.pdf
+Date: 2025-04-27 04:24:03
+
+Question 1: What is design documentation primarily used for?
+A. To create visual specifications for a design
+B. To log the process and rationale behind design decisions
+C. To brainstorm taglines for marketing
+D. To enforce clickable prototypes
+Correct Answer: B
+Explanation: Design documentation is a structured record of the process and rationale behind design decisions, enabling reflection and collaboration.
+
+Question 2: Why is design documentation especially important for enterprise UX workflows?
+A. It allows developers to debug software
+B. It simplifies user interface testing
+C. It organizes complex features involving many stakeholders and users
+D. It serves as a source of marketing content
+Correct Answer: C
+Explanation: Enterprise UX workflows often involve complex feature sets and multiple stakeholders, making documentation essential for clarity and collaboration.
+
+Question 3: What does design documentation allow designers to do for their future selves?
+A. Improve coding skills
+B. Reflect on design choices and log thoughts for later
+C. Create interactive prototypes
+D. Develop marketing strategies
+Correct Answer: B
+Explanation: Documentation helps designers reflect on their choices and provides a record for future reference, aiding in both personal and team collaboration.
+
+Question 4: Which of the following is NOT typically included in design documentation?
+A. Product strategy context
+B. User flow overview
+C. Marketing taglines
+D. Design principles
+Correct Answer: C
+Explanation: Marketing taglines are not part of design documentation; the focus is on design-related processes, rationale, and strategies.
+
+Question 5: What is a recommended way to organize shared workspaces for design documentation?
+A. Use floating post-its in Figma
+B. Allow unrestricted access for edits
+C. Ensure access for all but restrict accidental changes
+D. Exclude certain teams from documentation
+Correct Answer: C
+Explanation: Organizing shared workspaces with access for all while restricting accidental changes ensures collaboration without compromising documentation integrity.
+
+Question 6: What is one way to make Figma prototypes more user-friendly for collaborators?
+A. Restrict the use of prototypes entirely
+B. Use fake buttons indicating where to click
+C. Disable all hover states
+D. Force collaborators to use static mockups
+Correct Answer: B
+Explanation: Creating fake buttons like 'Click here to play the prototype' can guide collaborators to interact with prototypes more intuitively.
+
+Question 7: What should the product strategy context in design documentation include?
+A. The audience being targeted and the feature's integration points
+B. A list of clickable prototypes
+C. The team's coding skills
+D. Marketing campaign details
+Correct Answer: A
+Explanation: The product strategy context should outline the audience, goals, and how the feature integrates into the product, providing clarity on the design's purpose.
+

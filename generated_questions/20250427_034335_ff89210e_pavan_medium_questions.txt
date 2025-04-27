@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: pavan.pdf
+Date: 2025-04-27 03:44:07
+
+Question 1: What is Pavan Reddy Karjale's primary area of expertise?
+A. Web Development
+B. Flutter Development
+C. Machine Learning
+D. Data Science
+Correct Answer: B
+Explanation: Pavan Reddy Karjale is a skilled Flutter Developer with over 1 year of experience in designing and developing cross-platform mobile applications using the Flutter framework.
+
+Question 2: Which state management techniques has Pavan worked with?
+A. Redux and MobX
+B. Provider and Riverpod
+C. Vuex and Context API
+D. State and Context
+Correct Answer: B
+Explanation: Pavan has expertise in state management techniques such as Provider, Riverpod, and BLoC, as mentioned in the skills section.
+
+Question 3: Which project involved implementing payment integration?
+A. Xerox App
+B. E-Commerce App
+C. Food Delivery App
+D. Go Driver App
+Correct Answer: B
+Explanation: The E-Commerce App project involved implementing payment integration and product catalog features, as specified in the projects section.
+
+Question 4: At which company is Pavan currently working as a Flutter App Developer?
+A. Google
+B. Vish Universal
+C. Parul University
+D. Microsoft
+Correct Answer: B
+Explanation: Pavan is currently working as a Flutter App Developer at Vish Universal, as indicated in the experience section.
+
+Question 5: Which certification does Pavan hold related to his expertise?
+A. AWS Certified Solutions Architect
+B. Google Flutter Certification
+C. Microsoft Azure Developer
+D. Oracle Java Certification
+Correct Answer: B
+Explanation: Pavan holds the Google Flutter Certification, which aligns with his expertise in Flutter development.
+
+Question 6: What feature was built for the Go Driver App project?
+A. Order tracking
+B. Real-time ride tracking
+C. Document scanning
+D. Payment integration
+Correct Answer: B
+Explanation: The Go Driver App project involved creating real-time ride-tracking and driver allocation features, as mentioned in the projects section.
+
+Question 7: What version control system does Pavan use for collaboration?
+A. SVN
+B. Git
+C. Mercurial
+D. Bitbucket
+Correct Answer: B
+Explanation: Pavan uses Git for maintaining version control and efficient collaboration, as stated in the experience section.
+

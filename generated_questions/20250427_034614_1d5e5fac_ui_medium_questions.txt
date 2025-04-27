@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: ui.pdf
+Date: 2025-04-27 03:46:28
+
+Question 1: What is the primary purpose of design documentation?
+A. To create visual mockups for developers.
+B. To log the process, decisions, and rationale behind design choices.
+C. To brainstorm product taglines for marketing teams.
+D. To replace redlining in the design process.
+Correct Answer: B
+Explanation: The text explains that design documentation is about logging the process, decisions, and rationale behind design choices, making it a structured resource for reflecting and collaborating.
+
+Question 2: Why is design documentation particularly important in enterprise UX workflows?
+A. Because it focuses solely on individual screens.
+B. Because it involves many stakeholders and complex feature sets.
+C. Because it removes the need for collaboration.
+D. Because it is used only by developers.
+Correct Answer: B
+Explanation: The text highlights that enterprise UX workflows involve many stakeholders and complex feature sets, making clear and organized documentation crucial for alignment and collaboration.
+
+Question 3: What is one benefit of documenting your design principles?
+A. It ensures your designs are always static.
+B. It allows other teams, like marketing, to use them for inspiration.
+C. It eliminates the need for collaboration with developers.
+D. It prevents users from misunderstanding prototypes.
+Correct Answer: B
+Explanation: The text mentions that design principles can help teams like marketing brainstorm taglines, showing how documentation fosters cross-team collaboration.
+
+Question 4: Which of the following is an example of what can be documented in design documentation?
+A. User flow and interaction behavior.
+B. Only the final version of a design.
+C. Unrelated project tasks.
+D. Marketing strategy outcomes.
+Correct Answer: A
+Explanation: The text lists user flow and interaction behavior as examples of items to document, emphasizing their relevance to the design process.
+
+Question 5: Why is it important to use a secure platform for design documentation?
+A. To ensure no one can access it.
+B. To prevent accidental changes or deletion of important notes.
+C. To allow only the marketing team to edit it.
+D. To avoid using tools like Figma or Notion.
+Correct Answer: B
+Explanation: The text stresses the importance of a secure platform to avoid accidental changes or deletions, ensuring the integrity of the documentation.
+
+Question 6: What is one tip provided for using Figma effectively in design documentation?
+A. Avoid using sections to organize your canvas.
+B. Label sections like 'Ready for development' to guide developers.
+C. Rely solely on floating post-its for documentation.
+D. Force everyone to use clickable prototypes.
+Correct Answer: B
+Explanation: The text advises labeling sections as 'Ready for development' in Figma to make it easier for developers to find relevant content.
+
+Question 7: What should be included when outlining the product strategy context in design documentation?
+A. Only the goals of the marketing team.
+B. The reasons for building the feature, target audience, and how it fits into the product.
+C. A list of technical bugs in the product.
+D. Only the final visual specifications.
+Correct Answer: B
+Explanation: The text explains that the product strategy context should clarify why the feature is being built, the target audience, and how it integrates with the product.
+

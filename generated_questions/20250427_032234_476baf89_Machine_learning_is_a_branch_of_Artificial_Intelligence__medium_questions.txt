@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: Machine_learning_is_a_branch_of_Artificial_Intelligence_.pdf
+Date: 2025-04-27 03:22:47
+
+Question 1: What is the primary goal of machine learning?
+A. A. To explicitly program computers for every task
+B. B. To enable computers to learn from data and make predictions without explicit programming
+C. C. To replace all human decision-making processes
+D. D. To develop hardware specifically for data processing
+Correct Answer: B
+Explanation: Machine learning focuses on creating models and algorithms that allow computers to learn from data and make predictions, eliminating the need for explicit programming for every task.
+
+Question 2: Which type of machine learning uses labeled data to train models?
+A. A. Unsupervised Learning
+B. B. Reinforcement Learning
+C. C. Semi-Supervised Learning
+D. D. Supervised Learning
+Correct Answer: D
+Explanation: Supervised learning involves training models using labeled data to predict or classify new, unseen data.
+
+Question 3: What type of supervised learning algorithm is best suited for predicting continuous numerical values?
+A. A. Classification
+B. B. Regression
+C. C. Clustering
+D. D. Dimensionality Reduction
+Correct Answer: B
+Explanation: Regression algorithms in supervised learning are designed to predict continuous numerical values, unlike classification which predicts discrete categories.
+
+Question 4: Which clustering method is density-based and helps identify clusters in noisy data?
+A. A. K-Means Clustering
+B. B. Hierarchical Clustering
+C. C. DBSCAN
+D. D. Principal Component Analysis (PCA)
+Correct Answer: C
+Explanation: DBSCAN is a density-based clustering method that identifies clusters and handles noise effectively, making it suitable for complex datasets.
+
+Question 5: What is the main feature of reinforcement learning?
+A. A. It uses labeled and unlabeled data.
+B. B. It interacts with the environment and learns based on rewards.
+C. C. It focuses on dimensionality reduction.
+D. D. It finds patterns in unlabeled data.
+Correct Answer: B
+Explanation: Reinforcement learning involves interacting with the environment to learn optimal actions through trial and error based on rewards.
+
+Question 6: Which dimensionality reduction technique is commonly used to simplify datasets while retaining important features?
+A. A. K-Means Clustering
+B. B. Principal Component Analysis (PCA)
+C. C. Apriori Algorithm
+D. D. Q-Learning
+Correct Answer: B
+Explanation: Principal Component Analysis (PCA) is a widely-used dimensionality reduction technique that simplifies datasets by reducing features while preserving essential information.
+
+Question 7: What is the main characteristic of ensemble learning?
+A. A. It uses a single algorithm to train models.
+B. B. It combines multiple simple models to create a stronger model.
+C. C. It is only applicable to supervised learning tasks.
+D. D. It relies solely on clustering algorithms.
+Correct Answer: B
+Explanation: Ensemble learning combines multiple models to enhance accuracy and stability, making it a powerful approach in machine learning.
+

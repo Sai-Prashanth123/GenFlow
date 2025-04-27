@@ -1,0 +1,60 @@
+QUIZ QUESTIONS (Difficulty: medium)
+Generated from: ui.pdf
+Date: 2025-04-27 03:42:41
+
+Question 1: What is the primary purpose of design documentation for UX designers?
+A. A. To create static mockups for stakeholders
+B. B. To log design decisions and processes for future reference
+C. C. To replace the need for redlining and specs
+D. D. To eliminate the need for collaboration with developers
+Correct Answer: B
+Explanation: Design documentation is meant to record the unique process, decisions, and rationale behind creating a feature, making it useful for future reference and collaboration.
+
+Question 2: Why is documenting design decisions beneficial for an organization?
+A. A. It reduces the need for marketing efforts
+B. B. It ensures dev teams work independently
+C. C. It helps align product strategy and design decisions
+D. D. It replaces the need for user testing
+Correct Answer: C
+Explanation: Design documentation acts as a source of truth, aligning product strategy with design decisions and ensuring all teams are on the same page.
+
+Question 3: Which of the following is NOT typically included in design documentation?
+A. A. User flow and overview docs
+B. B. Design principles
+C. C. Company financial reports
+D. D. Interaction and behavior details
+Correct Answer: C
+Explanation: While design documentation includes user flow, design principles, and interaction details, financial reports are not part of it.
+
+Question 4: What is a suggested way to make Figma prototypes more user-friendly?
+A. A. Avoid using interactive elements
+B. B. Create fake buttons that say 'Click here to play the prototype'
+C. C. Only provide static mockups
+D. D. Use Figma's status labels exclusively
+Correct Answer: B
+Explanation: Adding fake buttons with clear instructions, like 'Click here to play the prototype,' ensures that collaborators can easily find and use the prototype features.
+
+Question 5: What is one of the main benefits of documenting your thought process as a UX designer?
+A. A. It eliminates the need for QA testing
+B. B. It allows you to find and fix any missing pieces in your design
+C. C. It reduces the complexity of your designs
+D. D. It replaces the need for team collaboration
+Correct Answer: B
+Explanation: Documenting your thought process helps you identify missing details or inconsistencies in your design, allowing for better quality assurance.
+
+Question 6: What is an important consideration when choosing a platform for design documentation?
+A. A. Ensure it can only be accessed by the UX team
+B. B. Select a platform that allows for floating post-its
+C. C. Choose a tool that ensures accessibility without risking accidental edits
+D. D. Use a platform that only supports textual documentation
+Correct Answer: C
+Explanation: It's essential to choose a platform that is accessible to everyone involved while preventing accidental changes to critical notes or documentation.
+
+Question 7: What is a key component of product strategy context in design documentation?
+A. A. Detailing the company's financial goals
+B. B. Explaining how user data is irrelevant to the design
+C. C. Clarifying why the feature is being built and its target audience
+D. D. Listing only the technical specifications of the feature
+Correct Answer: C
+Explanation: The product strategy context involves clarifying the purpose of the feature, the intended audience, and how it fits into the overall product strategy.
+
